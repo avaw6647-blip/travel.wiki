@@ -50,10 +50,6 @@
 <!-- /wp:list-item --> <!-- wp:list-item -->
 <li>Passport scan</li>
 <!-- /wp:list-item --> <!-- wp:list-item -->
-<li>Recent photo</li>
-<!-- /wp:list-item --> <!-- wp:list-item -->
-<li>Travel details</li>
-<!-- /wp:list-item --> <!-- wp:list-item -->
 <li>Email address</li>
 <!-- /wp:list-item --> <!-- wp:list-item -->
 <li>Payment method</li>
